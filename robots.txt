@@ -1,0 +1,7 @@
+User-agent: *
+Disallow: /admin/
+Disallow: /user/
+Disallow: /wp-admin/
+Disallow: /search/
+
+Sitemap: https://breathtiger.github.io/taipeitravel202611/sitemap.xml
